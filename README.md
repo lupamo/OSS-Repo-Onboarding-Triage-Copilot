@@ -15,7 +15,7 @@ Needs Python 3.10+, Node 18+ and Git
 ``` bash
 cd backend
 python -m venv .venv && source .venv/bin/activate
-pip install -r requirements
+pip install -r requirements.txt
 git clone https://github.com/repo/...
 export GITHUB_TOKEN=...
 python indexer.py ../../repo
